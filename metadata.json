@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Number Plate Recognition System",
+  "description": "Simulation and code architecture explorer for an Android-based Vehicle Number Plate Recognition and ASP.NET C# MVC system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
